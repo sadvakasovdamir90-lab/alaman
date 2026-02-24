@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>ALAMAN TEAM - ULTRA BIG LOGO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: transparent;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Russo One', sans-serif;
+            overflow: hidden;
+        }
+
+        .ultra-container {
+            display: flex;
+            align-items: center;
+            position: relative;
+            /* Виджеттің ұзындығын логоға сай кеңейту */
+            padding: 20px 60px 20px 220px; 
+            background: linear-gradient(90deg, rgba(0, 31, 63, 0.95) 0%, rgba(0, 10, 30, 0.8) 100%);
+            border: 4px solid #1a5276;
+            border-left: 15px solid #ffcc00;
+            border-radius: 0 50px 50px 0;
+            box-shadow: 0 0 50px rgba(0,0,0,0.9);
+        }
+
+        /* МЫНАУ - СЕН СҰРАҒАН ДӘУ ЛОГОТИП */
+        .giant-logo-area {
+            position: absolute;
+            left: -40px; /* Контейнерден қатты шығып тұрады */
+            top: 50%;
+            transform: translateY(-50%);
+            width: 280px; /* ӨЛШЕМІ ӨТЕ ҮЛКЕН */
+            height: 280px;
+            z-index: 100; /* Ең үстінде тұрады */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .giant-logo-area img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            /* Логотипке күштірек жарқыл беру */
+            filter: drop-shadow(0 0 25px rgba(255, 204, 0, 0.6));
+            animation: breathe 4s ease-in-out infinite;
+        }
+
+        /* Ақпараттық мәтін */
+        .info-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 300px;
+        }
+
+        .guild-label {
+            font-size: 20px;
+            color: #4a90e2;
+            letter-spacing: 5px;
+            margin-bottom: 2px;
+            text-transform: uppercase;
+        }
+
+        .guild-name-main {
+            font-size: 50px; /* Жазуды да дәу қылдық */
+            color: #fff;
+            line-height: 1;
+            text-shadow: 4px 4px 10px #000;
+            text-transform: uppercase;
+        }
+
+        .highlight-gold {
+            color: #ffcc00;
+        }
+
+        /* АНИМАЦИЯЛАР */
+        @keyframes breathe {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 20px rgba(255, 204, 0, 0.4)); }
+            50% { transform: scale(1.08); filter: drop-shadow(0 0 40px rgba(255, 204, 0, 0.8)); }
+        }
+
+        /* Жылтыр эффект */
+        .ultra-container::after {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            animation: sweep 4s infinite linear;
+        }
+
+        @keyframes sweep {
+            0% { left: -100%; }
+            50%, 100% { left: 150%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ultra-container">
+        <div class="giant-logo-area">
+            <img src="logo.png" alt="ALAMAN TEAM LOGO">
+        </div>
+
+        <div class="info-content">
+            <div class="guild-label">ГИЛЬДИЯ ID: 3092677767</div>
+            <div class="guild-name-main">ALAMAN <span class="highlight-gold">TEAM</span></div>
+        </div>
+    </div>
+
+</body>
+</html>
